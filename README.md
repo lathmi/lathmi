@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Lathmi Wanigasekara 👋
 
 ### Software Engineering Undergraduate | Backend & API Development | Full-Stack Development
